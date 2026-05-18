@@ -1,0 +1,11 @@
+name = "Nougad"
+uuid = "7a8b9c1d-2e3f-4a5b-6c7d-8e9f0a1b2c3d" # You can generate a random one
+authors = ["Oliver Hunewald <your@email.com>"]
+version = "0.1.0"
+
+[deps]
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+LinearAlgebra = "37e2e135-1896-538a-8002-809162985172"
+
+[compat]
+julia = "1.9"
